@@ -1,3 +1,15 @@
+## 🏠 NOW IN THE QUENNE FLEET — № 135
+
+This work now has a web door anyone can open — free, no sign-up, in English and Japanese:
+
+**▶ Open the web edition: https://nickjaimes.github.io/SG-IPAD-FLEET/aethermind-covid-19/**
+
+Part of the Corona family, № 133–141, released December 19, 2026.
+A theoretical design study / research proposal — read it as it stands.
+
+— Nick Santiago, Founder, QUENNE Initiative
+
+---
 # AETHERMIND-COVID-19-QUANTUM-BIOLOGICAL-TREATMENT-SYSTEM
 
 🦠 AETHERMIND COVID-19 & PANDEMIC RESPONSE SYSTEM
